@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>LEET Converter</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
@@ -10,7 +12,7 @@
         <nav>
             <ul>
                 <li><a href="index.html">Sobre</a></li>
-                <li><a href="coder.html">Conversor</a></li>
+                <li><a href="coder.html" aria-current="page">Conversor</a></li>
             </ul>
         </nav>
     </header>
@@ -19,8 +21,8 @@
             <div class="container_filho">
                 <h2>Conversor LEET</h2>
                 <div class="customtimput">
-                    <textarea id="normalText" rows="9" cols="50" placeholder="Digite o texto normal ou Leet aqui"></textarea>
-                    <textarea id="leetText" rows="9" cols="50" placeholder="O resultado da converção aparece aqui" readonly></textarea>
+                    <textarea id="normalText" aria-label="Texto para converter" rows="9" cols="50" placeholder="Digite o texto normal ou Leet aqui"></textarea>
+                    <textarea id="leetText" aria-label="Resultado" rows="9" cols="50" placeholder="O resultado da converção aparece aqui" readonly></textarea>
                 </div>
                 <div class="flex-container">
                     <button id="toLeetButton">Converter para LEET</button>
